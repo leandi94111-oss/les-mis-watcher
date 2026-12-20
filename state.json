@@ -1,5 +1,11 @@
 {
-  "available": {},
-  "notified": {},
+  "available": {
+    "main|10229562012634|Catégorie 3|Jeune - de 30 ans|10000": 1797778371,
+    "main|10229562012637|Catégorie 3|Jeune - de 30 ans|10000": 1797778371
+  },
+  "notified": {
+    "main|10229562012634|Catégorie 3|Jeune - de 30 ans|10000": 1797778371,
+    "main|10229562012637|Catégorie 3|Jeune - de 30 ans|10000": 1797778371
+  },
   "heartbeat": "2026-W51"
 }
