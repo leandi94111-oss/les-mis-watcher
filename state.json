@@ -1,8 +1,27 @@
 {
-  "available": {},
+  "available": {
+    "main|10229562012660|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012668|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012638|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012639|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012640|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012641|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012642|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012662|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012669|Catégorie 3|Jeune - de 30 ans|10000": 1797838511
+  },
   "notified": {
     "main|10229562012634|Catégorie 3|Jeune - de 30 ans|10000": 1797778371,
-    "main|10229562012637|Catégorie 3|Jeune - de 30 ans|10000": 1797778371
+    "main|10229562012637|Catégorie 3|Jeune - de 30 ans|10000": 1797778371,
+    "main|10229562012660|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012668|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012638|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012639|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012640|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012641|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012642|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012662|Catégorie 3|Jeune - de 30 ans|10000": 1797838511,
+    "main|10229562012669|Catégorie 3|Jeune - de 30 ans|10000": 1797838511
   },
   "heartbeat": "2026-W52"
 }
